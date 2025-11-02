@@ -1,0 +1,100 @@
+=======================================
+  FİNANSAL DASHBOARD - NASIL AÇILIR
+=======================================
+
+✅ SUNUCU ÇALIŞIYOR!
+
+Terminalde gördüğünüz:
+  ➜  Local:   http://localhost:5173/
+
+Bu, uygulamanın çalıştığı anlamına gelir.
+
+=======================================
+  TARAYICIDA AÇMA YÖNTEMLERİ
+=======================================
+
+Yöntem 1: Tarayıcı Adres Çubuğu
+---------------------------------
+1. Tarayıcınızı açın (Chrome, Edge, Firefox)
+2. Adres çubuğuna şunu yazın:
+   localhost:5173
+VEYA
+   http://localhost:5173
+
+3. Enter tuşuna basın
+
+Yöntem 2: Linki Kopyalayıp Yapıştırma
+-------------------------------------
+1. Terminaldeki "http://localhost:5173/" yazısını seçin
+2. Ctrl+C ile kopyalayın
+3. Tarayıcı adres çubuğuna Ctrl+V ile yapıştırın
+4. Enter tuşuna basın
+
+Yöntem 3: Dosya Gezgini ile
+-----------------------------
+1. Herhangi bir dosya gezginini açın
+2. Adres çubuğuna şunu yazın:
+   C:\Users\ardac\OneDrive\Masaüstü\debene\index.html
+3. Enter tuşuna basın
+   (NOT: Bu yöntem çalışmayabilir, Vite sunucusu gerekir)
+
+=======================================
+  SUNUCUYU DURDURMA
+=======================================
+
+Terminalde şunu yapın:
+  1. Terminal penceresine tıklayın
+  2. Ctrl+C tuşlarına basın
+  3. Sunucu durur
+
+=======================================
+  SUNUCUYU TEKRAR BAŞLATMA
+=======================================
+
+Terminalde şunu yazın:
+  npm run dev
+
+Enter tuşuna basın.
+
+=======================================
+  SORUN GİDERME
+=======================================
+
+❌ "Site bulunamadı" hatası alıyorum:
+→ Sunucunun çalıştığından emin olun
+→ Terminalde "Local: http://localhost:5173/" yazısını görün
+
+❌ "Erişim reddedildi" hatası:
+→ Terminali kapatıp yeniden başlatın
+→ npm run dev komutunu çalıştırın
+
+❌ Port 5173 kullanılıyor:
+→ Vite otomatik olarak 5174, 5175 gibi başka port kullanır
+→ Terminaldeki yeni port numarasını kullanın
+
+=======================================
+  DİKKAT
+=======================================
+
+⚠️ Terminal penceresini KAPATMAYIN!
+Sunucu terminal penceresinde çalışıyor.
+
+⚠️ Terminali kapatırsanız:
+→ Tarayıcıda site açılmaz
+→ Sunucuyu tekrar başlatmanız gerekir
+
+=======================================
+  BAŞARILI AÇILDI MI?
+=======================================
+
+Tarayıcıda şunları görmelisiniz:
+✅ "💰 Finansal Dashboard" başlığı
+✅ Döviz kurları (Dolar, Euro, vb.)
+✅ Kripto para fiyatları
+✅ Finansal haberler
+✅ Sağ üstte koyu/açık tema butonu
+
+=======================================
+  İYİ KULLANIMLAR! 🚀
+=======================================
+
